@@ -1,0 +1,68 @@
+.cuerpo {
+    background: linear-gradient(135deg,
+            #033a4e,
+            #74c3e2,
+            #2d86a7,
+            #003046);
+
+}
+
+h2 {
+    color: #ffffff;
+    text-shadow: 9px 4px 9px rgba(0, 0, 0, 1.3);
+
+}
+
+.LOGO {
+    margin-left: -55px;
+    margin-bottom: -55px;
+    width: 150px;
+    height: auto;
+}
+
+.plan-card {
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid #61defd;
+    transition: transform .3s, box-shadow .3s;
+}
+
+.plan-card:hover {
+    transform: scale(1.25);
+    box-shadow: 0 0 25px rgba(0, 255, 234, 0.6);
+}
+
+.plan-card h4 {
+    margin-bottom: 15px;
+}
+
+.plan-card .precio {
+    font-size: 28px;
+    font-weight: bold;
+    color: #03535e;
+}
+
+.plan-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.plan-card ul li {
+    margin-bottom: 8px;
+}
+
+.destacado {
+    border: 2px solid #e50914;
+}
+
+.btn {
+    background-color: #61defd;
+
+}
+
+.btn:hover {
+    background-color: rgb(255, 255, 255);
+}

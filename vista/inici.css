@@ -1,0 +1,47 @@
+body {
+  backdrop-filter: blur(6px);
+  opacity: inherit;
+  height: 100vh;
+  background-image: url("./img/fondo.jpg");
+  background-size: cover ;
+}
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-box {
+  width: 500px;
+  padding: 30px;
+  background: rgba(3, 3, 3, 0.75);
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.8);
+}
+
+.login-box a {
+  color: #00c3ff;
+  text-decoration: none;
+}
+.login-box button{
+  background-color: #00c3ff;
+  text-decoration: none;
+  border: none;
+}
+.login-box button:hover{
+  color: black;
+  background-color: #ffffff;
+  text-decoration: none;
+  border: none;
+}
+.login-box a:hover {
+  text-decoration: underline;
+}
+.LOGO {
+    margin-left: -55px;
+    margin-bottom: -55px;
+    width: 150px;
+    height: auto;
+}

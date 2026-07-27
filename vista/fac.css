@@ -1,0 +1,71 @@
+/* Fondo general */
+body {
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+  min-height: 100vh;
+}
+
+/* Contenedor */
+#factura {
+  max-width: 700px;
+}
+
+/* Tarjeta factura */
+.card {
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 18px;
+  background: linear-gradient(180deg, #0b0b0b, #000);
+}
+
+/* Título */
+.card h3 {
+  font-weight: 700;
+  margin-bottom: 20px;
+  border-bottom: 1px dashed rgba(255,255,255,0.2);
+  padding-bottom: 10px;
+}
+
+/* Textos */
+.card p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+  color: #dcdcdc;
+}
+
+/* Tabla */
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table th {
+  background: #111;
+  color: #9ad7ff;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+.table td {
+  background: #050505;
+  vertical-align: middle;
+}
+
+/* Total */
+.text-end h4 {
+  color: #00e0ff;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+/* Botón volver */
+.btn-success {
+  background: linear-gradient(135deg, #00c853, #009624);
+  border: none;
+  padding: 8px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.btn-success:hover {
+  filter: brightness(1.1);
+}
